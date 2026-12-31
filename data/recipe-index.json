@@ -348,6 +348,17 @@
     ]
   },
   {
+    "name": "Green Moong Dal",
+    "slug": "green-moong-dal",
+    "category": "Dal",
+    "summary": "Whole green moong pressure-cooked in an onion-tomato masala, finished with fresh coriander and an optional cumin tempering.",
+    "searchAliases": [
+      "Sabut Moong Dal",
+      "Whole Green Gram Curry",
+      "Green Gram Dal"
+    ]
+  },
+  {
     "name": "Homemade Muesli",
     "slug": "homemade-muesli",
     "category": "Breakfast",

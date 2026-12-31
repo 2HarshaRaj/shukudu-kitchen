@@ -14,8 +14,13 @@ Major.Minor.Patch
 
 ## Unreleased
 
+### Added
+
+- Added Green Moong Dal with a 100 g dry whole moong base for 2 people × 2 meals, induction pressure-cooking guidance, optional cumin tempering, and a Jeera Rice pairing.
+
 ### Changed
 
+- Changed site version to `v1.30.0`.
 - Clarified the Biriyani Pulao whole spice as a javitri blade (mace), using a small 2–3 cm section, and bumped the site version to `v1.27.1`.
 
 ### Added

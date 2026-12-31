@@ -1,0 +1,298 @@
+{
+  "name": "Green Moong Dal",
+  "slug": "green-moong-dal",
+  "category": "Dal",
+  "summary": "Whole green moong pressure-cooked in an onion-tomato masala, finished with fresh coriander and an optional cumin tempering.",
+  "details": {
+    "Cuisine": "North Indian",
+    "Status": "Finalized",
+    "Diet": "Vegetarian",
+    "Taste": "Excellent (user-confirmed)",
+    "Taste Rating": "5/5",
+    "Health Rating": "4.8/5 (subjective assessment)",
+    "Source": "Dassana’s Veg Recipes (adapted)"
+  },
+  "relationships": {
+    "mealTypes": ["Lunch", "Dinner"],
+    "dishTypes": ["Dal"],
+    "goesWellWith": ["jeera-rice"]
+  },
+  "householdBase": {
+    "people": 2,
+    "meals": 2,
+    "label": "2 people × 2 meals"
+  },
+  "scaling": {
+    "enabled": true,
+    "baseIngredient": "whole-green-moong",
+    "baseQuantity": 100,
+    "baseUnit": "g",
+    "baseScale": 1,
+    "inputMode": "options",
+    "options": [0.5, 0.75, 1, 1.25, 1.5, 2]
+  },
+  "ingredients": [
+    {
+      "section": "Main",
+      "items": [
+        {
+          "id": "whole-green-moong",
+          "quantity": 100,
+          "unit": "g",
+          "ingredient": "whole green moong (dry weight)",
+          "referenceQuantity": {
+            "quantity": 0.5,
+            "unit": "standard cup",
+            "approx": true
+          },
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "onion",
+          "quantity": 1,
+          "countLabel": "medium onion",
+          "weightGrams": 100,
+          "ingredient": "onion",
+          "preparation": "finely chopped",
+          "scalable": true,
+          "roundingType": "large-produce"
+        },
+        {
+          "id": "tomato",
+          "quantity": 1,
+          "countLabel": "medium-large tomato",
+          "weightGrams": 90,
+          "ingredient": "tomato",
+          "preparation": "finely chopped",
+          "scalable": true,
+          "roundingType": "large-produce"
+        },
+        {
+          "id": "green-chillies",
+          "ingredient": "green chillies",
+          "displayText": "1–2 green chillies, to taste, finely chopped",
+          "scalable": false
+        },
+        {
+          "id": "ginger-garlic-paste",
+          "quantity": 1,
+          "unit": "teaspoon",
+          "ingredient": "ginger-garlic paste",
+          "scalable": true,
+          "roundingType": "exact",
+          "scalingMode": "linear"
+        },
+        {
+          "id": "oil",
+          "quantity": 2,
+          "unit": "tablespoon",
+          "ingredient": "oil",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "bay-leaf",
+          "ingredient": "Indian bay leaf",
+          "displayText": "1 Indian bay leaf (tej patta)",
+          "scalable": false
+        },
+        {
+          "id": "cumin-seeds",
+          "quantity": 0.5,
+          "unit": "teaspoon",
+          "ingredient": "cumin seeds",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "turmeric-powder",
+          "quantity": 0.25,
+          "unit": "teaspoon",
+          "ingredient": "turmeric powder",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "red-chilli-powder",
+          "quantity": 0.25,
+          "unit": "teaspoon",
+          "ingredient": "red chilli powder",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "coriander-powder",
+          "quantity": 0.5,
+          "unit": "teaspoon",
+          "ingredient": "coriander powder",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "garam-masala",
+          "quantity": 0.25,
+          "unit": "teaspoon",
+          "ingredient": "garam masala",
+          "scalable": true,
+          "roundingType": "exact",
+          "scalingMode": "linear"
+        },
+        {
+          "id": "water",
+          "quantity": 600,
+          "unit": "ml",
+          "ingredient": "water",
+          "referenceQuantity": {
+            "quantity": 2.5,
+            "unit": "standard cup",
+            "approx": false
+          },
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "extra-water",
+          "quantity": 120,
+          "unit": "ml",
+          "ingredient": "additional water",
+          "preparation": "up to this amount, as needed",
+          "referenceQuantity": {
+            "quantity": 0.5,
+            "unit": "standard cup",
+            "approx": false
+          },
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "salt",
+          "ingredient": "salt",
+          "displayText": "Salt, as required",
+          "scalable": false
+        },
+        {
+          "id": "coriander-leaves",
+          "quantity": 2,
+          "unit": "tablespoon",
+          "weightGrams": 5,
+          "ingredient": "coriander leaves",
+          "preparation": "chopped",
+          "scalable": true,
+          "roundingType": "exact",
+          "scalingMode": "linear"
+        }
+      ]
+    },
+    {
+      "section": "Optional Tempering",
+      "items": [
+        {
+          "id": "oil-tempering",
+          "quantity": 1,
+          "unit": "tablespoon",
+          "ingredient": "oil",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "cumin-seeds-tempering",
+          "quantity": 0.5,
+          "unit": "teaspoon",
+          "ingredient": "cumin seeds",
+          "scalable": true,
+          "roundingType": "exact"
+        },
+        {
+          "id": "asafoetida-tempering",
+          "ingredient": "asafoetida",
+          "displayText": "1 pinch asafoetida (hing)",
+          "scalable": false
+        },
+        {
+          "id": "red-chilli-powder-tempering",
+          "quantity": 0.25,
+          "unit": "teaspoon",
+          "ingredient": "red chilli powder",
+          "scalable": true,
+          "roundingType": "exact"
+        }
+      ]
+    }
+  ],
+  "preparation": [
+    {
+      "lead": "Rinse and soak for 1–2 hours or overnight:",
+      "ingredientIds": ["whole-green-moong"],
+      "after": "Drain the soaking water. Overnight soaking may shorten the pressure-cooking time."
+    },
+    {
+      "lead": "Finely chop:",
+      "ingredientIds": ["onion", "tomato", "green-chillies"]
+    }
+  ],
+  "cookingMethod": [
+    {
+      "lead": "Heat in a 3-litre pressure cooker at the base scale:",
+      "ingredientIds": ["oil"],
+      "after": "For larger batches, use a cooker that can hold the ingredients within its fill limit for beans."
+    },
+    {
+      "lead": "Add the whole spices and let the cumin splutter:",
+      "ingredientIds": ["bay-leaf", "cumin-seeds"]
+    },
+    {
+      "lead": "Add and sauté until light golden:",
+      "ingredientIds": ["onion"]
+    },
+    {
+      "lead": "Add and sauté until the raw aroma disappears:",
+      "ingredientIds": ["ginger-garlic-paste", "green-chillies"]
+    },
+    {
+      "lead": "Add the tomato and ground spices:",
+      "ingredientIds": ["tomato", "turmeric-powder", "red-chilli-powder", "coriander-powder", "garam-masala"],
+      "after": "Sauté until the tomato is pulpy and the oil separates."
+    },
+    {
+      "lead": "Add the soaked, drained beans, water and salt:",
+      "ingredientIds": ["whole-green-moong", "water", "extra-water", "salt"],
+      "after": "Start with the main water quantity, add the extra water as needed, and mix well."
+    },
+    {
+      "text": "Lock the lid and heat on induction at 1200–1400 W until the first whistle."
+    },
+    {
+      "text": "Reduce to 600–800 W and adjust as needed to maintain pressure. Cook for about 12–15 minutes after the first whistle, aiming for beans that are thoroughly softened. The original recipe uses 10–12 whistles in total."
+    },
+    {
+      "text": "Switch off the heat and let the pressure release naturally before opening the lid. Check the beans. If they are still firm, pressure cook a little longer and let the pressure release naturally again."
+    },
+    {
+      "text": "Simmer uncovered for 5–6 minutes and mash a few beans. Adjust the consistency until the dal is thick enough to coat a spoon."
+    },
+    {
+      "lead": "For the optional tempering, heat in a small pan:",
+      "ingredientIds": ["oil-tempering"]
+    },
+    {
+      "lead": "For the optional tempering, add and let splutter:",
+      "ingredientIds": ["cumin-seeds-tempering"]
+    },
+    {
+      "lead": "For the optional tempering, switch off the heat and add:",
+      "ingredientIds": ["asafoetida-tempering", "red-chilli-powder-tempering"],
+      "after": "Pour the tempering over the dal and mix."
+    },
+    {
+      "lead": "Finish with:",
+      "ingredientIds": ["coriander-leaves"]
+    }
+  ],
+  "servingSuggestions": [
+    "Serve hot with steamed rice or chapati."
+  ],
+  "notes": [
+    "Adapted from Dassana’s Veg Recipes — Green Moong Dal (Green Gram Curry): https://www.vegrecipesofindia.com/whole-green-moong-dal-recipe/"
+  ]
+}
